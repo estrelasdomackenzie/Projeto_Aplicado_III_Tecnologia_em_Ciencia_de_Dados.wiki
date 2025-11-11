@@ -39,6 +39,8 @@ O código foi desenvolvido em Python e segue um pipeline completo de:
 ## Objetivo
 Desenvolver um modelo que identifique doenças prováveis e recomende o especialista médico ideal a partir de sintomas relatados.
 
+
+## Autoria
 - Aline A. Ferreira - RA: 10433718
 - Karen Santos Souza - RA: 10342208
 - Natallia Rodrigues de Oliveira - RA: 10444681
